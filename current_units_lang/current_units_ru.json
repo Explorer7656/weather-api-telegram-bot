@@ -1,0 +1,9 @@
+{
+  "time": "ISO 8601",
+  "interval": "секунды",
+  "temperature": "°C",
+  "windspeed": "км/ч",
+  "winddirection": "°",
+  "is_day": "",
+  "weathercode": "код WMO"
+}

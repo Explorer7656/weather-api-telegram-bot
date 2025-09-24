@@ -1,0 +1,114 @@
+{
+  "0": {
+    "day": { "description": "Sonnig" },
+    "night": { "description": "Klar" }
+  },
+  "1": {
+    "day": { "description": "Überwiegend sonnig" },
+    "night": { "description": "Überwiegend klar" }
+  },
+  "2": {
+    "day": { "description": "Teilweise bewölkt" },
+    "night": { "description": "Teilweise bewölkt" }
+  },
+  "3": {
+    "day": { "description": "Bewölkt" },
+    "night": { "description": "Bewölkt" }
+  },
+  "45": {
+    "day": { "description": "Nebelig" },
+    "night": { "description": "Nebelig" }
+  },
+  "48": {
+    "day": { "description": "Reifnebel" },
+    "night": { "description": "Reifnebel" }
+  },
+  "51": {
+    "day": { "description": "Leichter Nieselregen" },
+    "night": { "description": "Leichter Nieselregen" }
+  },
+  "53": {
+    "day": { "description": "Nieselregen" },
+    "night": { "description": "Nieselregen" }
+  },
+  "55": {
+    "day": { "description": "Starker Nieselregen" },
+    "night": { "description": "Starker Nieselregen" }
+  },
+  "56": {
+    "day": { "description": "Leichter gefrierender Nieselregen" },
+    "night": { "description": "Leichter gefrierender Nieselregen" }
+  },
+  "57": {
+    "day": { "description": "Gefrierender Nieselregen" },
+    "night": { "description": "Gefrierender Nieselregen" }
+  },
+  "61": {
+    "day": { "description": "Leichter Regen" },
+    "night": { "description": "Leichter Regen" }
+  },
+  "63": {
+    "day": { "description": "Regen" },
+    "night": { "description": "Regen" }
+  },
+  "65": {
+    "day": { "description": "Starker Regen" },
+    "night": { "description": "Starker Regen" }
+  },
+  "66": {
+    "day": { "description": "Leichter gefrierender Regen" },
+    "night": { "description": "Leichter gefrierender Regen" }
+  },
+  "67": {
+    "day": { "description": "Gefrierender Regen" },
+    "night": { "description": "Gefrierender Regen" }
+  },
+  "71": {
+    "day": { "description": "Leichter Schneefall" },
+    "night": { "description": "Leichter Schneefall" }
+  },
+  "73": {
+    "day": { "description": "Schnee" },
+    "night": { "description": "Schnee" }
+  },
+  "75": {
+    "day": { "description": "Starker Schneefall" },
+    "night": { "description": "Starker Schneefall" }
+  },
+  "77": {
+    "day": { "description": "Schneekörner" },
+    "night": { "description": "Schneekörner" }
+  },
+  "80": {
+    "day": { "description": "Leichte Schauer" },
+    "night": { "description": "Leichte Schauer" }
+  },
+  "81": {
+    "day": { "description": "Schauer" },
+    "night": { "description": "Schauer" }
+  },
+  "82": {
+    "day": { "description": "Starke Schauer" },
+    "night": { "description": "Starke Schauer" }
+  },
+  "85": {
+    "day": { "description": "Leichte Schneeschauer" },
+    "night": { "description": "Leichte Schneeschauer" }
+  },
+  "86": {
+    "day": { "description": "Schneeschauer" },
+    "night": { "description": "Schneeschauer" }
+  },
+  "95": {
+    "day": { "description": "Gewitter" },
+    "night": { "description": "Gewitter" }
+  },
+  "96": {
+    "day": { "description": "Leichtes Gewitter mit Hagel" },
+    "night": { "description": "Leichtes Gewitter mit Hagel" }
+  },
+  "99": {
+    "day": { "description": "Gewitter mit Hagel" },
+    "night": { "description": "Gewitter mit Hagel" }
+  }
+}

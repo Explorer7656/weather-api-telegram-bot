@@ -1,0 +1,114 @@
+{
+  "0": {
+    "day": { "description": "Soleado" },
+    "night": { "description": "Despejado" }
+  },
+  "1": {
+    "day": { "description": "Mayormente soleado" },
+    "night": { "description": "Mayormente despejado" }
+  },
+  "2": {
+    "day": { "description": "Parcialmente nublado" },
+    "night": { "description": "Parcialmente nublado" }
+  },
+  "3": {
+    "day": { "description": "Nublado" },
+    "night": { "description": "Nublado" }
+  },
+  "45": {
+    "day": { "description": "Neblinoso" },
+    "night": { "description": "Neblinoso" }
+  },
+  "48": {
+    "day": { "description": "Niebla con escarcha" },
+    "night": { "description": "Niebla con escarcha" }
+  },
+  "51": {
+    "day": { "description": "Llovizna ligera" },
+    "night": { "description": "Llovizna ligera" }
+  },
+  "53": {
+    "day": { "description": "Llovizna" },
+    "night": { "description": "Llovizna" }
+  },
+  "55": {
+    "day": { "description": "Llovizna intensa" },
+    "night": { "description": "Llovizna intensa" }
+  },
+  "56": {
+    "day": { "description": "Llovizna helada ligera" },
+    "night": { "description": "Llovizna helada ligera" }
+  },
+  "57": {
+    "day": { "description": "Llovizna helada" },
+    "night": { "description": "Llovizna helada" }
+  },
+  "61": {
+    "day": { "description": "Lluvia ligera" },
+    "night": { "description": "Lluvia ligera" }
+  },
+  "63": {
+    "day": { "description": "Lluvia" },
+    "night": { "description": "Lluvia" }
+  },
+  "65": {
+    "day": { "description": "Lluvia intensa" },
+    "night": { "description": "Lluvia intensa" }
+  },
+  "66": {
+    "day": { "description": "Lluvia helada ligera" },
+    "night": { "description": "Lluvia helada ligera" }
+  },
+  "67": {
+    "day": { "description": "Lluvia helada" },
+    "night": { "description": "Lluvia helada" }
+  },
+  "71": {
+    "day": { "description": "Nieve ligera" },
+    "night": { "description": "Nieve ligera" }
+  },
+  "73": {
+    "day": { "description": "Nieve" },
+    "night": { "description": "Nieve" }
+  },
+  "75": {
+    "day": { "description": "Nieve intensa" },
+    "night": { "description": "Nieve intensa" }
+  },
+  "77": {
+    "day": { "description": "Granizo menudo" },
+    "night": { "description": "Granizo menudo" }
+  },
+  "80": {
+    "day": { "description": "Chubascos ligeros" },
+    "night": { "description": "Chubascos ligeros" }
+  },
+  "81": {
+    "day": { "description": "Chubascos" },
+    "night": { "description": "Chubascos" }
+  },
+  "82": {
+    "day": { "description": "Chubascos intensos" },
+    "night": { "description": "Chubascos intensos" }
+  },
+  "85": {
+    "day": { "description": "Chubascos de nieve ligera" },
+    "night": { "description": "Chubascos de nieve ligera" }
+  },
+  "86": {
+    "day": { "description": "Chubascos de nieve" },
+    "night": { "description": "Chubascos de nieve" }
+  },
+  "95": {
+    "day": { "description": "Tormenta" },
+    "night": { "description": "Tormenta" }
+  },
+  "96": {
+    "day": { "description": "Tormenta ligera con granizo" },
+    "night": { "description": "Tormenta ligera con granizo" }
+  },
+  "99": {
+    "day": { "description": "Tormenta con granizo" },
+    "night": { "description": "Tormenta con granizo" }
+  }
+}

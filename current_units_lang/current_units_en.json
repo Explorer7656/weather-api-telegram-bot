@@ -1,0 +1,9 @@
+{
+  "time": "ISO 8601",
+  "interval": "seconds",
+  "temperature": "°C",
+  "windspeed": "km/h",
+  "winddirection": "°",
+  "is_day": "",
+  "weathercode": "WMO code"
+}

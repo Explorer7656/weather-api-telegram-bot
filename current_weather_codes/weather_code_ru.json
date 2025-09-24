@@ -1,0 +1,114 @@
+{
+  "0": {
+    "day": { "description": "Солнечно" },
+    "night": { "description": "Ясно" }
+  },
+  "1": {
+    "day": { "description": "Преимущественно солнечно" },
+    "night": { "description": "Преимущественно ясно" }
+  },
+  "2": {
+    "day": { "description": "Переменная облачность" },
+    "night": { "description": "Переменная облачность" }
+  },
+  "3": {
+    "day": { "description": "Облачно" },
+    "night": { "description": "Облачно" }
+  },
+  "45": {
+    "day": { "description": "Туманно" },
+    "night": { "description": "Туманно" }
+  },
+  "48": {
+    "day": { "description": "Инейный туман" },
+    "night": { "description": "Инейный туман" }
+  },
+  "51": {
+    "day": { "description": "Лёгкая морось" },
+    "night": { "description": "Лёгкая морось" }
+  },
+  "53": {
+    "day": { "description": "Морось" },
+    "night": { "description": "Морось" }
+  },
+  "55": {
+    "day": { "description": "Сильная морось" },
+    "night": { "description": "Сильная морось" }
+  },
+  "56": {
+    "day": { "description": "Лёгкая ледяная морось" },
+    "night": { "description": "Лёгкая ледяная морось" }
+  },
+  "57": {
+    "day": { "description": "Ледяная морось" },
+    "night": { "description": "Ледяная морось" }
+  },
+  "61": {
+    "day": { "description": "Небольшой дождь" },
+    "night": { "description": "Небольшой дождь" }
+  },
+  "63": {
+    "day": { "description": "Дождь" },
+    "night": { "description": "Дождь" }
+  },
+  "65": {
+    "day": { "description": "Сильный дождь" },
+    "night": { "description": "Сильный дождь" }
+  },
+  "66": {
+    "day": { "description": "Лёгкий ледяной дождь" },
+    "night": { "description": "Лёгкий ледяной дождь" }
+  },
+  "67": {
+    "day": { "description": "Ледяной дождь" },
+    "night": { "description": "Ледяной дождь" }
+  },
+  "71": {
+    "day": { "description": "Лёгкий снег" },
+    "night": { "description": "Лёгкий снег" }
+  },
+  "73": {
+    "day": { "description": "Снег" },
+    "night": { "description": "Снег" }
+  },
+  "75": {
+    "day": { "description": "Сильный снег" },
+    "night": { "description": "Сильный снег" }
+  },
+  "77": {
+    "day": { "description": "Снежная крупа" },
+    "night": { "description": "Снежная крупа" }
+  },
+  "80": {
+    "day": { "description": "Небольшие ливни" },
+    "night": { "description": "Небольшие ливни" }
+  },
+  "81": {
+    "day": { "description": "Ливни" },
+    "night": { "description": "Ливни" }
+  },
+  "82": {
+    "day": { "description": "Сильные ливни" },
+    "night": { "description": "Сильные ливни" }
+  },
+  "85": {
+    "day": { "description": "Небольшие снежные ливни" },
+    "night": { "description": "Небольшие снежные ливни" }
+  },
+  "86": {
+    "day": { "description": "Снежные ливни" },
+    "night": { "description": "Снежные ливни" }
+  },
+  "95": {
+    "day": { "description": "Гроза" },
+    "night": { "description": "Гроза" }
+  },
+  "96": {
+    "day": { "description": "Лёгкая гроза с градом" },
+    "night": { "description": "Лёгкая гроза с градом" }
+  },
+  "99": {
+    "day": { "description": "Гроза с градом" },
+    "night": { "description": "Гроза с градом" }
+  }
+}
